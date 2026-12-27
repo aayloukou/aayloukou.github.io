@@ -16,5 +16,5 @@ Comparer les taux de sortie plutôt que les seuls volumes. Le taux mensuel pond�
 
 ## Reproduire l’étude
 
-Décompresser le dossier puis ouvrir Reseau.pbip dans Power BI Desktop récent sous Windows. Conserver les dossiers Report et SemanticModel ensemble. Les trois pages portent sur les mois, les zones et les agents. Les données sont intégrées en Power Query. Le script SQLite reproduit le modèle séparément. Ouverture Desktop non vérifiée.
+Décompresser le dossier puis ouvrir Reseau.pbip dans Power BI Desktop récent sous Windows. Conserver les dossiers Report et SemanticModel ensemble. Les trois pages portent sur les mois, les zones et les agents. Les données sont intégrées en Power Query. Le script SQLite reproduit le modèle séparément.
 
