@@ -13,11 +13,11 @@ jobs:
       - name: Vérifier et ranger le film
         run: |
           set -eu
-          cat assemblage/parta[a-q] > film/Axel-Loukou-Film.mp4
-          test "$(git hash-object film/Axel-Loukou-Film.mp4)" = "2b7f93d214dbfa948f1a4aaa90493785d3f4f5aa"
+          cat assemblage/parta[a-n] > film/Axel-Loukou-Film.mp4
+          test "$(git hash-object film/Axel-Loukou-Film.mp4)" = "cdde5326d6155bfed93b3341526143d4070fdde1"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add film/Axel-Loukou-Film.mp4
-          git rm assemblage/parta[a-q]
+          git rm assemblage/parta[a-n]
           git commit -m "Reconstituer et vérifier le film complet"
           git push origin HEAD:film-parcours-axel
