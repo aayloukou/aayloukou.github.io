@@ -14,7 +14,7 @@ jobs:
         run: |
           set -eu
           cat assemblage/parta[a-q] > film/Axel-Loukou-Film.mp4
-          test "$(git hash-object film/Axel-Loukou-Film.mp4)" = "12e88594c4d0d033d3859b325f993396a45b4613"
+          test "$(git hash-object film/Axel-Loukou-Film.mp4)" = "2b7f93d214dbfa948f1a4aaa90493785d3f4f5aa"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add film/Axel-Loukou-Film.mp4
