@@ -1,0 +1,23 @@
+Prospects reçus = SUM(Activite[Prospects])
+
+Nouveaux contrats = SUM(Activite[Affaires])
+
+Résiliations = SUM(Activite[Departs])
+
+Production nette = [Nouveaux contrats]-[Résiliations]
+
+Primes émises = SUM(Activite[Primes])
+
+Commissions versées = SUM(Activite[Commissions])
+
+Conversion = DIVIDE([Nouveaux contrats],[Prospects reçus])
+
+Prime moyenne = DIVIDE([Primes émises],[Nouveaux contrats])
+
+Taux de commission = DIVIDE([Commissions versées],[Primes émises])
+
+Taux de sortie mensuel = DIVIDE([Résiliations],SUM(Activite[Ouverture]))
+
+Portefeuille final = CALCULATE(SUM(Activite[Cloture]), LASTNONBLANK(Calendrier[Mois], 1))
+
+Agents actifs = DISTINCTCOUNT(Activite[Agent])

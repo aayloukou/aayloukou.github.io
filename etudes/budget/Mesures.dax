@@ -1,0 +1,4 @@
+CA = SUM(Budget[Ventes])
+Marge = SUM(Budget[Marge])
+Taux de marge = DIVIDE([Marge],[CA])
+Ecart = [CA]-SUM(Budget[Budget])
