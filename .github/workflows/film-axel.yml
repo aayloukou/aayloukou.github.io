@@ -1,0 +1,23 @@
+name: Assembler le film du portfolio
+on:
+  push:
+    branches: [film-parcours-axel]
+    paths: ['assemblage/**']
+permissions:
+  contents: write
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier et ranger le film
+        run: |
+          set -eu
+          cat assemblage/parta[a-q] > film/Axel-Loukou-Film.mp4
+          test "$(git hash-object film/Axel-Loukou-Film.mp4)" = "12e88594c4d0d033d3859b325f993396a45b4613"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add film/Axel-Loukou-Film.mp4
+          git rm assemblage/parta[a-q]
+          git commit -m "Reconstituer et vérifier le film complet"
+          git push origin HEAD:film-parcours-axel
